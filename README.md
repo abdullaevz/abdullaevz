@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">I am a backend developer. 💻</p>
+<p align="left">I am a developer. 💻</p>
 
 
 ###
